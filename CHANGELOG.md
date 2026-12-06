@@ -3,6 +3,7 @@
 ## v0.8.27
 
 - Prevent the standalone from claiming Max patches, JSON, JavaScript, PDF, audio documents or URL schemes through inherited runtime metadata.
+- Give the standalone its own creator code (`FKit`) instead of Max's `max2`, so macOS no longer chooses Field Kit to open newly saved Max patches.
 
 - Receive rendered audio from Looper directly into the selected loop, keeping the other loops and their playback states.
 - Show receive status in Source, Input & Files. Incoming audio waits while a source operation is active and is committed only after a successful load.
